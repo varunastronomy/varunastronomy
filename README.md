@@ -6,7 +6,7 @@
   **Computational Astrophysicist · Scientific Python Developer · PhD Research Scholar**  
   **CHRIST (Deemed to be University), Bengaluru, India**
 
-  [![Software](https://img.shields.io/badge/Research_Software-19_Public_Projects-37C7FF?style=for-the-badge)](#-research-software-command-deck)
+  [![Software](https://img.shields.io/badge/Research_Software-20_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 </div>
@@ -61,6 +61,15 @@ These loops connect the portfolio's software themes to the astrophysical systems
 **Methods:** event processing · GTIs · HIDs · power spectra · FFT/\(Z^2\) searches · PyXspec · MCMC · uncertainty propagation
 
 ## Research-software command deck
+
+### Earth observation
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/projects/early-season-crop-mapping.webp" width="760" alt="Open Early-season Crop Mapping, a Sentinel-2 project on classifying farm parcels"></a>
+  <br><strong><a href="https://github.com/varunastronomy/early-season-crop-mapping">Early-season crop mapping</a></strong>
+  <br><sub>Sentinel-2 crop classification benchmarked on 120,000 parcel-years, with a batch pipeline for new fields.</sub>
+  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/early-season-crop-mapping#satellite-views-of-the-2018-holdout">Real satellite maps and results</a></sub>
+</p>
 
 ### Mission processing and products
 
