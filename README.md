@@ -6,7 +6,7 @@
   **Computational Astrophysicist · Scientific Python Developer · PhD Research Scholar**  
   **CHRIST (Deemed to be University), Bengaluru, India**
 
-  [![Software](https://img.shields.io/badge/Research_Software-20_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
+  [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 </div>
@@ -70,6 +70,22 @@ These loops connect the portfolio's software themes to the astrophysical systems
   <br><sub>Sentinel-2 crop classification benchmarked on 120,000 parcel-years, with a batch pipeline for new fields.</sub>
   <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/early-season-crop-mapping#satellite-views-of-the-2018-holdout">Real satellite maps and results</a></sub>
 </p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/sentinel-flood-mapping"><img src="assets/projects/sentinel-flood-mapping.webp" width="760" alt="Open Flood Mapping at 10 m, a Sentinel-1 and terrain benchmark"></a>
+  <br><strong><a href="https://github.com/varunastronomy/sentinel-flood-mapping">Flood Mapping at 10 m with Sentinel-1 and Terrain Data</a></strong>
+  <br><sub>Native-resolution benchmark on 103 satellite tiles from 38 events, with eight activations held out for testing.</sub>
+  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events">Measured results</a></sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#satellite-and-holdout-animations"><img src="assets/projects/sentinel-flood-mapping/radar-to-flood-map.gif" width="100%" alt="Loop showing real Sentinel-1 radar before and after a flood, model predictions, and reference comparison"></a><br><strong>Real radar and flood predictions</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events"><img src="assets/projects/sentinel-flood-mapping/eight-event-benchmark.gif" width="100%" alt="Loop comparing measured flood IoU across eight unseen events"></a><br><strong>Held-out benchmark results</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
 
 ### Mission processing and products
 
