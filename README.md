@@ -1,8 +1,11 @@
 <div align="center">
-  # M. Varun | Space Data → Research Software → Discovery
+  # M. Varun
 
-  **Computational Astrophysicist · Scientific Python Developer · PhD Research Scholar**  
-  **CHRIST (Deemed to be University), Bengaluru, India**
+  **Scientific Software Developer · Geospatial ML · Earth Observation**
+
+  I build Python pipelines for satellite imagery, from data preparation and model validation to GIS-ready maps.
+
+  PhD Research Scholar · CHRIST (Deemed to be University), Bengaluru, India
 
   [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
@@ -54,13 +57,13 @@
 
 <p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
 
-## Mission profile
+## About me
+
+My Earth observation portfolio covers early-season crop classification, flood extent mapping, and urban change detection with Sentinel imagery. I test models on held-out data, document where they succeed and fail, and export results as GeoTIFFs and GIS polygons. My PhD research in X-ray astronomy adds experience with mission data, statistical inference, and uncertainty analysis.
 
 <div align="center">
   <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
 </div>
-
-I build reproducible software that carries X-ray observations from mission products to defensible scientific measurements. My work spans neutron-star binaries, thermonuclear bursts, burst oscillations, QPO searches, spectral modelling, variability, polarimetry, archive automation, and publication-ready analysis.
 
 ```text
 MISSION DATA → CALIBRATION → TIMING + SPECTRA → INFERENCE → PEER-REVIEWED SCIENCE
@@ -188,17 +191,16 @@ Automatically refreshed daily and available on demand.
 
 - **First Polarimetric View of GX 349+2 with IXPE** — *The Astrophysical Journal* 985, 229 (2025). [DOI](https://doi.org/10.3847/1538-4357/add330)
 
-## What I bring to a mission team
+## What I bring to an engineering team
 
-- End-to-end ownership from event products to traceable scientific outputs
-- Research-grade Python and Linux automation across mission archives
-- Signal processing, spectral inference, uncertainty propagation, and statistical caution
-- Failure-aware pipelines, checkpoints, structured reports, and reproducible figures
-- Peer-reviewed experience turning complex observations into defensible results
+- Python and Linux automation for satellite imagery and space mission archives
+- Held-out model evaluation, error analysis, and documented precision–recall tradeoffs
+- GeoTIFFs, vector exports, and quality reports that analysts can inspect in a GIS
+- Checkpointed processing and reproducible analyses for complex datasets
 
 ## Professional direction
 
-Open to research-software engineering, scientific data science, mission-data operations, space-sector R&D, and Python development roles where careful computation supports real discovery.
+Open to geospatial machine learning, Earth observation, scientific software engineering, and space-data engineering roles.
 
 <div align="center">
 
