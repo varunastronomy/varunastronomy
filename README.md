@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
-
   # M. Varun | Space Data → Research Software → Discovery
 
   **Computational Astrophysicist · Scientific Python Developer · PhD Research Scholar**  
@@ -13,7 +11,54 @@
   [Earth observation projects and animations](#earth-observation)
 </div>
 
+## Earth observation
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change.webp" width="760" alt="Urban change detection using two real Sentinel-2 acquisitions over Chongqing and a candidate change overlay"></a>
+  <br><strong><a href="https://github.com/varunastronomy/sentinel-urban-change">Urban Change Detection with Sentinel-2</a></strong>
+  <br><sub>Compare two satellite images and export candidate urban changes as a GeoTIFF and GIS polygons.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+  <a href="https://github.com/varunastronomy/sentinel-flood-mapping"><img src="assets/projects/sentinel-flood-mapping.webp" width="100%" alt="Open Flood Mapping at 10 m, a Sentinel-1 and terrain benchmark"></a>
+  <br><strong><a href="https://github.com/varunastronomy/sentinel-flood-mapping">Flood Mapping at 10 m with Sentinel-1 and Terrain Data</a></strong>
+  <br><sub>Native-resolution benchmark on 103 satellite tiles from 38 events, with eight activations held out for testing.</sub>
+  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events">Measured results</a></sub>
+    </td>
+    <td width="50%" align="center">
+  <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/projects/early-season-crop-mapping.webp" width="100%" alt="Open Early-season Crop Mapping, a Sentinel-2 project on classifying farm parcels"></a>
+  <br><strong><a href="https://github.com/varunastronomy/early-season-crop-mapping">Early-season crop mapping</a></strong>
+  <br><sub>Sentinel-2 crop classification benchmarked on 120,000 parcel-years, with a batch pipeline for new fields.</sub>
+  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/early-season-crop-mapping#satellite-views-of-the-2018-holdout">Real satellite maps and results</a></sub>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/chongqing-change-review.gif" width="100%" alt="Loop of real Chongqing imagery, model predictions, and benchmark errors"></a><br><strong>Chongqing before, after and reference check</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/brittany-geotiff-to-gis.gif" width="100%" alt="Loop of real Brittany imagery, the change raster and exported GIS polygons"></a><br><strong>Brittany GeoTIFF to GIS demo</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Modified Copernicus Sentinel data 2017–2018 · <a href="https://github.com/varunastronomy/sentinel-urban-change#benchmark-results">Benchmark results and sources</a></sub></p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#satellite-and-holdout-animations"><img src="assets/projects/sentinel-flood-mapping/radar-to-flood-map.gif" width="100%" alt="Loop showing real Sentinel-1 radar before and after a flood, model predictions, and reference comparison"></a><br><strong>Real radar and flood predictions</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events"><img src="assets/projects/sentinel-flood-mapping/eight-event-benchmark.gif" width="100%" alt="Loop comparing measured flood IoU across eight unseen events"></a><br><strong>Held-out benchmark results</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
+
 ## Mission profile
+
+<div align="center">
+  <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
+</div>
 
 I build reproducible software that carries X-ray observations from mission products to defensible scientific measurements. My work spans neutron-star binaries, thermonuclear bursts, burst oscillations, QPO searches, spectral modelling, variability, polarimetry, archive automation, and publication-ready analysis.
 
@@ -63,46 +108,6 @@ These loops connect the portfolio's software themes to the astrophysical systems
 **Methods:** event processing · GTIs · HIDs · power spectra · FFT/\(Z^2\) searches · PyXspec · MCMC · uncertainty propagation
 
 ## Research-software command deck
-
-### Earth observation
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change.webp" width="760" alt="Urban change detection using two real Sentinel-2 acquisitions over Chongqing and a candidate change overlay"></a>
-  <br><strong><a href="https://github.com/varunastronomy/sentinel-urban-change">Urban Change Detection with Sentinel-2</a></strong>
-  <br><sub>Compare two satellite images and export candidate urban changes as a GeoTIFF and GIS polygons.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/chongqing-change-review.gif" width="100%" alt="Loop of real Chongqing imagery, model predictions, and benchmark errors"></a><br><strong>Chongqing before, after and reference check</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/brittany-geotiff-to-gis.gif" width="100%" alt="Loop of real Brittany imagery, the change raster and exported GIS polygons"></a><br><strong>Brittany GeoTIFF to GIS demo</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Modified Copernicus Sentinel data 2017–2018 · <a href="https://github.com/varunastronomy/sentinel-urban-change#benchmark-results">Benchmark results and sources</a></sub></p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/projects/early-season-crop-mapping.webp" width="760" alt="Open Early-season Crop Mapping, a Sentinel-2 project on classifying farm parcels"></a>
-  <br><strong><a href="https://github.com/varunastronomy/early-season-crop-mapping">Early-season crop mapping</a></strong>
-  <br><sub>Sentinel-2 crop classification benchmarked on 120,000 parcel-years, with a batch pipeline for new fields.</sub>
-  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/early-season-crop-mapping#satellite-views-of-the-2018-holdout">Real satellite maps and results</a></sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/sentinel-flood-mapping"><img src="assets/projects/sentinel-flood-mapping.webp" width="760" alt="Open Flood Mapping at 10 m, a Sentinel-1 and terrain benchmark"></a>
-  <br><strong><a href="https://github.com/varunastronomy/sentinel-flood-mapping">Flood Mapping at 10 m with Sentinel-1 and Terrain Data</a></strong>
-  <br><sub>Native-resolution benchmark on 103 satellite tiles from 38 events, with eight activations held out for testing.</sub>
-  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events">Measured results</a></sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#satellite-and-holdout-animations"><img src="assets/projects/sentinel-flood-mapping/radar-to-flood-map.gif" width="100%" alt="Loop showing real Sentinel-1 radar before and after a flood, model predictions, and reference comparison"></a><br><strong>Real radar and flood predictions</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events"><img src="assets/projects/sentinel-flood-mapping/eight-event-benchmark.gif" width="100%" alt="Loop comparing measured flood IoU across eight unseen events"></a><br><strong>Held-out benchmark results</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
 
 ### Mission processing and products
 
