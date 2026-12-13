@@ -1,5 +1,5 @@
 <div align="center">
-  # M. Varun
+  <h1>M. Varun</h1>
 
   **Scientific Software Developer · Geospatial ML · Earth Observation**
 
