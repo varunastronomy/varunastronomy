@@ -9,6 +9,8 @@
   [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
+
+  [Earth observation projects and animations](#earth-observation)
 </div>
 
 ## Mission profile
@@ -63,6 +65,21 @@ These loops connect the portfolio's software themes to the astrophysical systems
 ## Research-software command deck
 
 ### Earth observation
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change.webp" width="760" alt="Urban change detection using two real Sentinel-2 acquisitions over Chongqing and a candidate change overlay"></a>
+  <br><strong><a href="https://github.com/varunastronomy/sentinel-urban-change">Urban Change Detection with Sentinel-2</a></strong>
+  <br><sub>Compare two satellite images and export candidate urban changes as a GeoTIFF and GIS polygons.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/chongqing-change-review.gif" width="100%" alt="Loop of real Chongqing imagery, model predictions, and benchmark errors"></a><br><strong>Chongqing before, after and reference check</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/brittany-geotiff-to-gis.gif" width="100%" alt="Loop of real Brittany imagery, the change raster and exported GIS polygons"></a><br><strong>Brittany GeoTIFF to GIS demo</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Modified Copernicus Sentinel data 2017–2018 · <a href="https://github.com/varunastronomy/sentinel-urban-change#benchmark-results">Benchmark results and sources</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/projects/early-season-crop-mapping.webp" width="760" alt="Open Early-season Crop Mapping, a Sentinel-2 project on classifying farm parcels"></a>
