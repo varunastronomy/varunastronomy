@@ -16,17 +16,38 @@
 
 ## Geospatial intelligence
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence"><img src="assets/projects/geospatial-intelligence/cover.webp" width="760" alt="Geospatial workbench with urban growth, Sentinel-1 ground-motion, and population-weighted heat exposure benchmarks"></a>
-  <br><strong><a href="https://github.com/varunastronomy/agt-geospatial-intelligence">Geospatial Intelligence Workbench</a></strong>
-</p>
+### Urban Growth Intelligence
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence">Urban Growth Intelligence</a> ·
-  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation">Sentinel-1 Ground Motion</a> ·
-  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure">Climate Heat Exposure</a>
-  <br><a href="https://github.com/varunastronomy/agt-geospatial-intelligence"><img src="assets/projects/geospatial-intelligence/benchmark-gallery.gif" width="760" alt="Loop of real built-up growth maps, coherent terrain displacement, and historical heat exposure with uncertainty intervals"></a>
-</p>
+Bengaluru built-up expansion benchmark with 112,560 held-out raster cells. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence)
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence"><img src="assets/projects/geospatial-intelligence/urban-results.png" width="390" alt="Built-up growth reference map and held-out model scores"></a><br><strong>Holdout maps</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence"><img src="assets/projects/geospatial-intelligence/urban-growth.gif" width="390" alt="Five GHSL built-surface epochs from 2000 to 2020"></a><br><strong>Built-up growth replay</strong></td>
+  </tr>
+</table>
+
+### Sentinel-1 Ground Motion
+
+Coherence-screened line-of-sight displacement from public Sentinel-1 interferograms over Campi Flegrei. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation)
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation"><img src="assets/projects/geospatial-intelligence/sentinel1-results.png" width="390" alt="Relative displacement rate and Sentinel-1 coherence"></a><br><strong>Displacement and coherence maps</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation"><img src="assets/projects/geospatial-intelligence/sentinel1-ground-motion.gif" width="390" alt="Eleven measured epochs of relative ground displacement"></a><br><strong>Relative displacement replay</strong></td>
+  </tr>
+</table>
+
+### Climate Heat Exposure
+
+Population-weighted heat exposure across 26 warm seasons in the Bengaluru region. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure)
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure"><img src="assets/projects/geospatial-intelligence/climate-results.png" width="390" alt="Bengaluru area heat-exposure map and district-level uncertainty"></a><br><strong>Exposure and uncertainty maps</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure"><img src="assets/projects/geospatial-intelligence/climate-heat-exposure.gif" width="390" alt="Annual heat exposure from 2000 to 2025"></a><br><strong>Warm-season heat replay</strong></td>
+  </tr>
+</table>
 
 ## CPU inference capstone
 
