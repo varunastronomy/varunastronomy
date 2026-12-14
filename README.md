@@ -11,8 +11,25 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## Orbit classification
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/orbit-family-classification"><img src="assets/projects/orbit-family-classification/cover.webp" width="760" alt="Synthetic orbit classification benchmark with a scatter plot of held-out orbital inclination and eccentricity"></a>
+  <br><strong><a href="https://github.com/varunastronomy/orbit-family-classification">Orbit Family Classification with Calibrated Abstention</a></strong>
+  <br><sub>706 synthetic trajectories · physics feature ablation · confidence testing on four unfamiliar orbit families.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/orbit-family-classification#animated-demos"><img src="assets/projects/orbit-family-classification/physics-ablation.gif" width="100%" alt="Loop comparing model performance with and without orbital features"></a><br><strong>Physics feature ablation</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/orbit-family-classification#animated-demos"><img src="assets/projects/orbit-family-classification/abstention-replay.gif" width="100%" alt="Loop comparing confidence-only decisions with orbital support checks and showing an unfamiliar family that the checks miss"></a><br><strong>When the model abstains</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub><a href="https://github.com/varunastronomy/orbit-family-classification#held-out-results">Held-out results and failure cases</a></sub></p>
 
 ## Orbit estimation
 
