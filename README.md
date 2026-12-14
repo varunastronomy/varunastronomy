@@ -11,8 +11,22 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## Geospatial intelligence
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence"><img src="assets/projects/geospatial-intelligence/cover.webp" width="760" alt="Geospatial workbench with urban growth, Sentinel-1 ground-motion, and population-weighted heat exposure benchmarks"></a>
+  <br><strong><a href="https://github.com/varunastronomy/agt-geospatial-intelligence">Geospatial Intelligence Workbench</a></strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence">Urban Growth Intelligence</a> ·
+  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation">Sentinel-1 Ground Motion</a> ·
+  <a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure">Climate Heat Exposure</a>
+  <br><a href="https://github.com/varunastronomy/agt-geospatial-intelligence"><img src="assets/projects/geospatial-intelligence/benchmark-gallery.gif" width="760" alt="Loop of real built-up growth maps, coherent terrain displacement, and historical heat exposure with uncertainty intervals"></a>
+</p>
 
 ## CPU inference capstone
 
