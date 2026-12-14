@@ -11,8 +11,25 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Earth observation projects and animations](#earth-observation)
+  [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## Spacecraft telemetry
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection.webp" width="760" alt="Concept illustration for Spacecraft Telemetry Anomaly Detection, showing a research satellite above Earth"></a>
+  <br><strong><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection">Spacecraft Telemetry Anomaly Detection</a></strong>
+  <br><sub>Historical ESA and NASA/JPL anomaly benchmarks with a restartable shadow replay.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection/nasa-telemetry-replay.gif" width="100%" alt="Loop of archived SMAP telemetry with a labeled anomaly and alerts inside and outside the reference interval"></a><br><strong>NASA/JPL telemetry replay</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection/shadow-policy-results.gif" width="100%" alt="Loop comparing measured false alerts, missed events, and shadow replay recovery checks"></a><br><strong>Alert tradeoff and rollback checks</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub>Concept cover by ImageGen · GIFs use historical telemetry and recorded results · <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection/blob/main/assets/shadow-policy-summary.webp">Alert comparison</a> · <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#results">Benchmark results</a></sub></p>
 
 ## Earth observation
 
