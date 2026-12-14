@@ -11,8 +11,25 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## Orbit estimation
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark"><img src="assets/projects/sparse-orbit-estimation/cover.webp" width="760" alt="Sparse-observation orbit estimation benchmark cover showing a simulated orbit and marked observation gaps"></a>
+  <br><strong><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark">Sparse-Observation Orbit Estimation</a></strong>
+  <br><sub>36 held-out synthetic trajectories · 71.4 m position RMSE and 95.0% uncertainty coverage in the gap scenario.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#animated-demos"><img src="assets/projects/sparse-orbit-estimation/gap-replay.gif" width="100%" alt="Loop comparing constant-velocity and physics-based prediction errors through a simulated measurement gap"></a><br><strong>Observation gap replay</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#animated-demos"><img src="assets/projects/sparse-orbit-estimation/gate-tradeoff.gif" width="100%" alt="Loop comparing a Kalman filter's response to biased sensor readings and unexpected orbital motion"></a><br><strong>Sensor bias and unexpected motion</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#results">Benchmark results and limitations</a></sub></p>
 
 ## Spacecraft telemetry
 
