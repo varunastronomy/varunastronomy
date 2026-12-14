@@ -11,8 +11,25 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## CPU inference capstone
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/space-data-cpu-inference"><img src="assets/projects/cpu-inference-capstone/cover.webp" width="760" alt="CPU inference pipeline cover showing two replay paths and their shared report format"></a>
+  <br><strong><a href="https://github.com/varunastronomy/space-data-cpu-inference">Reproducible CPU Inference for Space Data</a></strong>
+  <br><sub>Orbit estimation and abstention, archived NASA/JPL telemetry replay, and FP32 versus INT8 evidence · 82.8 ms p95 for a simulated orbit request.</sub>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/space-data-cpu-inference#orbit-classification-and-abstention"><img src="assets/projects/cpu-inference-capstone/orbit-policy.gif" width="100%" alt="Loop showing how the capstone accepts a supported synthetic orbit and withholds a larger unfamiliar orbit"></a><br><strong>Orbit decision replay</strong></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/space-data-cpu-inference#cpu-latency-size-and-memory"><img src="assets/projects/cpu-inference-capstone/cpu-tradeoffs.gif" width="100%" alt="Loop comparing full precision and INT8 ONNX models by file size and p95 request latency"></a><br><strong>FP32 and INT8 CPU benchmark</strong></td>
+  </tr>
+</table>
+
+<p align="center"><sub><a href="https://github.com/varunastronomy/space-data-cpu-inference#results">Measured results</a> · <a href="https://github.com/varunastronomy/space-data-cpu-inference#run-both-examples">Run both examples</a></sub></p>
 
 ## Orbit classification
 
