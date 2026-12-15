@@ -1,15 +1,13 @@
 <div align="center">
-  <h1>M. Varun</h1>
-
-  **Scientific Software Developer · Geospatial ML · Earth Observation**
+  <h1><img src="assets/profile/portfolio-banner.webp" width="1440" alt="M. Varun · Scientific Software Developer · Geospatial ML · Earth Observation"></h1>
 
   I build Python pipelines for satellite imagery, from data preparation and model validation to GIS-ready maps.
 
   PhD Research Scholar · CHRIST (Deemed to be University), Bengaluru, India
 
-  [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-37C7FF?style=for-the-badge)](#research-software-command-deck)
-  [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
-  [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
+  [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-D9A659?style=for-the-badge)](#research-software-command-deck)
+  [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-E3BD79?style=for-the-badge)](#-peer-reviewed-science)
+  [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-1D1913?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
   [Satellite analytics](#satellite-analytics) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
@@ -20,23 +18,27 @@
 
 62.8% fused accuracy over 5,605 patches in six held-out cities, with a measured radar fallback. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping)
 
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/urban-form-cover.webp" width="390" alt="Whole-city satellite benchmark"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="390" alt="Sentinel sensor fallback replay"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/urban-form-cover.webp" width="1440" alt="Whole-city urban form benchmark with paired radar and optical samples."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="1280" alt="Looping six-city demonstration comparing fused predictions with radar-only fallback."></a>
+</p>
+
+<p align="center"><sub>Sentinel imagery from <a href="https://github.com/zhu-xlab/So2Sat-LCZ42">So2Sat LCZ42</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>
 
 ### Reproducible Satellite Inference Runner
 
 Resumed a real mixed batch after SIGTERM with matching artifact hashes. A single changed input reprocessed one job. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner)
 
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/runner-cover.webp" width="390" alt="Measured recovery runs"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="390" alt="Interrupted batch replay"></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/runner-cover.webp" width="1440" alt="Four-job satellite inference benchmark with measured processing time and memory."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="1440" alt="Looping recovery demonstration showing per-run cache reuse and changed inputs."></a>
+</p>
 
 ## Geospatial intelligence
 
