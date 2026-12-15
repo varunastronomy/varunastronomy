@@ -11,30 +11,30 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-AF7CFF?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-111827?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Satellite analytics](#satellite-analytics-for-bear-systems) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [Satellite analytics](#satellite-analytics) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
 
-## Satellite analytics for Bear Systems
+## Satellite analytics
 
 ### Urban Form Mapping with Sentinel-1 and Sentinel-2
 
-62.8% fused accuracy over 5,605 patches in six held-out cities, with a measured radar fallback. [Project and results](https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/02-urban-form-mapping)
+62.8% fused accuracy over 5,605 patches in six held-out cities, with a measured radar fallback. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping)
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/bear-systems-satellite/urban-form-cover.webp" width="390" alt="Whole-city satellite benchmark"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/bear-systems-satellite/sensor-fallback-replay.gif" width="390" alt="Sentinel sensor fallback replay"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/urban-form-cover.webp" width="390" alt="Whole-city satellite benchmark"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="390" alt="Sentinel sensor fallback replay"></a></td>
   </tr>
 </table>
 
 ### Reproducible Satellite Inference Runner
 
-Resumed a real mixed batch after SIGTERM with matching artifact hashes. A single changed input reprocessed one job. [Project and results](https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/03-satellite-inference-runner)
+Resumed a real mixed batch after SIGTERM with matching artifact hashes. A single changed input reprocessed one job. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner)
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/bear-systems-satellite/runner-cover.webp" width="390" alt="Measured recovery runs"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/bear-systems-satellite-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/bear-systems-satellite/resume-replay.gif" width="390" alt="Interrupted batch replay"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/runner-cover.webp" width="390" alt="Measured recovery runs"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="390" alt="Interrupted batch replay"></a></td>
   </tr>
 </table>
 
