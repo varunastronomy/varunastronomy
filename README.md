@@ -1,102 +1,91 @@
 <div align="center">
-  <h1><img src="assets/profile/portfolio-banner.webp" width="1440" alt="M. Varun · Scientific Software Developer · Geospatial ML · Earth Observation"></h1>
-
-  I build Python pipelines for satellite imagery, from data preparation and model validation to GIS-ready maps.
-
-  PhD Research Scholar · CHRIST (Deemed to be University), Bengaluru, India
-
-  [![Software](https://img.shields.io/badge/Research_Software-21_Featured_Projects-D9A659?style=for-the-badge)](#research-software-command-deck)
-  [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-E3BD79?style=for-the-badge)](#-peer-reviewed-science)
-  [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-1D1913?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
-
-  [Satellite vision and language](#satellite-vision-and-language) · [Satellite analytics](#satellite-analytics) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  <h1><img src="assets/profile/orbital-dawn.gif" width="1200" alt="M. Varun · Earth observation and scientific machine learning · animated orbital sunrise artwork"></h1>
+  <h2>From satellite pixels to answers you can audit.</h2>
+  <p>I build machine-learning and scientific Python pipelines for satellite imagery and space mission data.</p>
+  <p>PhD Research Scholar · CHRIST (Deemed to be University), Bengaluru</p>
+  <p>
+    <a href="#satellite-vision-and-language">Satellite AI</a> ·
+    <a href="#satellite-analytics">Data engineering</a> ·
+    <a href="#peer-reviewed-science">Publications</a> ·
+    <a href="#project-library">Project library</a> ·
+    <a href="https://github.com/varunastronomy?tab=repositories">All repositories</a>
+  </p>
 </div>
 
 ## Satellite vision and language
 
-### Satellite Spatial VQA
-
-10/24 correct for the base model, tuned model, and shuffled-image control. [Code and results](https://github.com/varunastronomy/satellite-spatial-vqa)
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-cover.webp" width="960" alt="Satellite Spatial VQA cover using real satellite imagery"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-demo.gif" width="960" alt="Animated replay of Satellite Spatial VQA results"></a>
-</p>
-
-<sub><a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
-
-### Satellite Building Grounding
-
-4/6 correct across three SpaceNet 7 sites with two supplied boxes per image. [Code and results](https://github.com/varunastronomy/satellite-building-grounding)
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-cover.webp" width="960" alt="Satellite Building Grounding cover using real satellite imagery"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-demo.gif" width="960" alt="Animated replay of Satellite Building Grounding results"></a>
-</p>
-
-<sub><a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
-
-### Satellite Change Captioning
-
-3/6 correct across three SpaceNet 7 pairs and their reversed versions. [Code and results](https://github.com/varunastronomy/satellite-change-captioning)
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-cover.webp" width="960" alt="Satellite Change Captioning cover using real satellite imagery"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-demo.gif" width="960" alt="Animated replay of Satellite Change Captioning results"></a>
-</p>
-
-<sub><a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
-
-### Satellite Image Retrieval
-
-Relevant tile ranked first for 2/4 queries. Mean nDCG@5 was 0.682 across galleries of 3 to 7 tiles. [Code and results](https://github.com/varunastronomy/satellite-image-retrieval)
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-cover.webp" width="960" alt="Satellite Image Retrieval cover using real satellite imagery"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-demo.gif" width="960" alt="Animated replay of Satellite Image Retrieval results"></a>
-</p>
-
-<sub><a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-motion.gif" width="390" alt="Satellite tiles replay with base, LoRA, and shuffled-image answers compared against a reference"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-spatial-vqa">Satellite Spatial VQA</a></strong><br>
+      LoRA tuning and a shuffled-image control on held-out Sentinel-2 tiles.<br>
+      <sub><a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-motion.gif" width="390" alt="A gold ring tracks the selected building, showing both a correct selection and an error"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-building-grounding">Satellite Building Grounding</a></strong><br>
+      Text-guided selection of annotated building boxes. 4 of 6 prompts correct.<br>
+      <sub><a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-motion.gif" width="390" alt="A moving swipe compares the same two satellite views in forward and reversed order"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-change-captioning">Satellite Change Captioning</a></strong><br>
+      A swipe through real before-and-after imagery and the reversed-pair test.<br>
+      <sub><a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-motion.gif" width="390" alt="Two ranked satellite tiles per query with the relevance labels and ranking score"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-image-retrieval">Satellite Image Retrieval</a></strong><br>
+      Reranked held-out tiles with a relevant image first for 2 of 4 queries.<br>
+      <sub><a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+    </td>
+  </tr>
+</table>
 
 ## Satellite analytics
 
-### Urban Form Mapping with Sentinel-1 and Sentinel-2
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="390" alt="Fused optical and radar urban form predictions with radar-only fallback"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping">Urban Form Mapping</a></strong><br>
+      62.8% fused accuracy across 5,605 patches in six held-out cities.
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="390" alt="Satellite inference replay showing checkpoint recovery and cache reuse"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner">Reproducible Satellite Inference</a></strong><br>
+      Resumes interrupted runs with matching outputs and reprocesses changed inputs.
+    </td>
+  </tr>
+</table>
 
-62.8% fused accuracy over 5,605 patches in six held-out cities, with a measured radar fallback. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping)
+<sub>Urban form imagery from <a href="https://github.com/zhu-xlab/So2Sat-LCZ42">So2Sat LCZ42</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/urban-form-cover.webp" width="1440" alt="Whole-city urban form benchmark with paired radar and optical samples."></a>
-</p>
+## About my work
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="1280" alt="Looping six-city demonstration comparing fused predictions with radar-only fallback."></a>
-</p>
+I use Python and Linux to process complex sensor data, test models on held-out examples, and ship outputs analysts can inspect and rerun. My NICER and AstroSat research adds experience with instrument calibration, time series, and uncertainty analysis.
 
-<p align="center"><sub>Sentinel imagery from <a href="https://github.com/zhu-xlab/So2Sat-LCZ42">So2Sat LCZ42</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub></p>
+Open to roles in Earth observation, geospatial machine learning, scientific software, and space-data engineering.
 
-### Reproducible Satellite Inference Runner
+## Peer-reviewed science
 
-Resumed a real mixed batch after SIGTERM with matching artifact hashes. A single changed input reprocessed one job. [Project and results](https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner)
+### First-author research
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/runner-cover.webp" width="1440" alt="Four-job satellite inference benchmark with measured processing time and memory."></a>
-</p>
+- **Discovery of a 459 Hz Burst Oscillation in XTE J1810−189 with NICER** — *The Astrophysical Journal* 995, 153 (2025). [DOI](https://doi.org/10.3847/1538-4357/ae21d3)
+- **Spectral and Type I X-ray Burst Studies of M15 X-2 Using NICER Observations** — *Journal of High Energy Astrophysics* 49, 100461 (2026). [DOI](https://doi.org/10.1016/j.jheap.2025.100461)
+- **Spectral and Type I X-ray Burst Studies of 4U 1702−429 Using AstroSat Observations** — *MNRAS* 529, 2234–2241 (2024). [DOI](https://doi.org/10.1093/mnras/stae636)
 
-<p align="center">
-  <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="1440" alt="Looping recovery demonstration showing per-run cache reuse and changed inputs."></a>
-</p>
+### Co-authored research
+
+- **First Polarimetric View of GX 349+2 with IXPE** — *The Astrophysical Journal* 985, 229 (2025). [DOI](https://doi.org/10.3847/1538-4357/add330)
+
+## Project library
+
+<details>
+<summary><strong>Geospatial intelligence, orbit analysis, and telemetry</strong></summary>
 
 ## Geospatial intelligence
 
@@ -244,43 +233,10 @@ Population-weighted heat exposure across 26 warm seasons in the Bengaluru region
 
 <p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
 
-## About me
+</details>
 
-My Earth observation portfolio covers early-season crop classification, flood extent mapping, and urban change detection with Sentinel imagery. I test models on held-out data, document where they succeed and fail, and export results as GeoTIFFs and GIS polygons. My PhD research in X-ray astronomy adds experience with mission data, statistical inference, and uncertainty analysis.
-
-<div align="center">
-  <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
-</div>
-
-```text
-MISSION DATA → CALIBRATION → TIMING + SPECTRA → INFERENCE → PEER-REVIEWED SCIENCE
-     🛰️             ⚙️              📈               🧠                🌌
-```
-
-<div align="center">
-  <img src="assets/research-workflow.gif" width="100%" alt="Synthetic workflow from space data through analysis and interpretation">
-  <br><sub><b>Synthetic portfolio visualisation:</b> conceptual workflow, not observational data.</sub>
-</div>
-
-## Dynamic universe
-
-These loops connect the portfolio's software themes to the astrophysical systems being studied.
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-burst.gif" width="100%" alt="Synthetic thermonuclear burst on an accreting neutron star"><br><b>Thermonuclear neutron-star burst</b><br><sub>Runaway surface burning motivates burst timing, morphology, spectroscopy, and oscillation searches.</sub></td>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/spinning-black-hole.gif" width="100%" alt="Synthetic rotating black hole and relativistic accretion flow"><br><b>Rotating black hole</b><br><sub>Relativistic accretion links high-energy observations to compact-object geometry and strong gravity.</sub></td>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-jets.gif" width="100%" alt="Synthetic accreting neutron star with bipolar jets"><br><b>Neutron-star jets</b><br><sub>Accretion, magnetic fields, and outflows connect timing and spectral state evolution.</sub></td>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/stellar-flare.gif" width="100%" alt="Synthetic magnetic flare above a stellar surface"><br><b>Magnetic stellar flare</b><br><sub>Transient detection and time-resolved analysis reveal rapid energy release in magnetised plasma.</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="assets/dynamic-universe/accreting-binary.gif" width="70%" alt="Synthetic binary system transferring matter into an accretion disk"><br><b>Accreting compact binary</b><br><sub>Roche-lobe overflow feeds the disc–compact-object system that underpins the portfolio's mission pipelines, HIDs, timing, and spectroscopy.</sub></td>
-  </tr>
-</table>
-
-> **Visualisation note:** These are AI-created conceptual illustrations with subtle presentation animation. They are not numerical simulations, observational data, or scale-accurate physical models.
+<details>
+<summary><strong>Technical skills and research software</strong></summary>
 
 ## Technical flight deck
 
@@ -340,6 +296,54 @@ These loops connect the portfolio's software themes to the astrophysical systems
 
 > Each project documents assumptions, dependencies, permission terms, and validation boundaries. Syntax success is not presented as scientific validation.
 
+</details>
+
+<details>
+<summary><strong>Astrophysics research and visualizations</strong></summary>
+
+## About me
+
+My Earth observation portfolio covers early-season crop classification, flood extent mapping, and urban change detection with Sentinel imagery. I test models on held-out data, document where they succeed and fail, and export results as GeoTIFFs and GIS polygons. My PhD research in X-ray astronomy adds experience with mission data, statistical inference, and uncertainty analysis.
+
+<div align="center">
+  <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
+</div>
+
+```text
+MISSION DATA → CALIBRATION → TIMING + SPECTRA → INFERENCE → PEER-REVIEWED SCIENCE
+     🛰️             ⚙️              📈               🧠                🌌
+```
+
+<div align="center">
+  <img src="assets/research-workflow.gif" width="100%" alt="Synthetic workflow from space data through analysis and interpretation">
+  <br><sub><b>Synthetic portfolio visualisation:</b> conceptual workflow, not observational data.</sub>
+</div>
+
+## Dynamic universe
+
+These loops connect the portfolio's software themes to the astrophysical systems being studied.
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-burst.gif" width="100%" alt="Synthetic thermonuclear burst on an accreting neutron star"><br><b>Thermonuclear neutron-star burst</b><br><sub>Runaway surface burning motivates burst timing, morphology, spectroscopy, and oscillation searches.</sub></td>
+    <td width="50%" align="center"><img src="assets/dynamic-universe/spinning-black-hole.gif" width="100%" alt="Synthetic rotating black hole and relativistic accretion flow"><br><b>Rotating black hole</b><br><sub>Relativistic accretion links high-energy observations to compact-object geometry and strong gravity.</sub></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-jets.gif" width="100%" alt="Synthetic accreting neutron star with bipolar jets"><br><b>Neutron-star jets</b><br><sub>Accretion, magnetic fields, and outflows connect timing and spectral state evolution.</sub></td>
+    <td width="50%" align="center"><img src="assets/dynamic-universe/stellar-flare.gif" width="100%" alt="Synthetic magnetic flare above a stellar surface"><br><b>Magnetic stellar flare</b><br><sub>Transient detection and time-resolved analysis reveal rapid energy release in magnetised plasma.</sub></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/dynamic-universe/accreting-binary.gif" width="70%" alt="Synthetic binary system transferring matter into an accretion disk"><br><b>Accreting compact binary</b><br><sub>Roche-lobe overflow feeds the disc–compact-object system that underpins the portfolio's mission pipelines, HIDs, timing, and spectroscopy.</sub></td>
+  </tr>
+</table>
+
+> **Visualisation note:** These are AI-created conceptual illustrations with subtle presentation animation. They are not numerical simulations, observational data, or scale-accurate physical models.
+
+</details>
+
+<details>
+<summary><strong>Live repository index</strong></summary>
+
 ## Live repository index
 
 Automatically refreshed daily and available on demand.
@@ -366,34 +370,6 @@ Automatically refreshed daily and available on demand.
 - [xspecfit-spectral-fitting](https://github.com/varunastronomy/xspecfit-spectral-fitting) — Automate multi-observation X-ray spectral fitting, uncertainty reporting, and review with PyXspec.
 <!-- REPOSITORY_INDEX_END -->
 
-## Peer-reviewed science
+</details>
 
-### First-author research
-
-- **Discovery of a 459 Hz Burst Oscillation in XTE J1810−189 with NICER** — *The Astrophysical Journal* 995, 153 (2025). [DOI](https://doi.org/10.3847/1538-4357/ae21d3)
-- **Spectral and Type I X-ray Burst Studies of M15 X-2 Using NICER Observations** — *Journal of High Energy Astrophysics* 49, 100461 (2026). [DOI](https://doi.org/10.1016/j.jheap.2025.100461)
-- **Spectral and Type I X-ray Burst Studies of 4U 1702−429 Using AstroSat Observations** — *MNRAS* 529, 2234–2241 (2024). [DOI](https://doi.org/10.1093/mnras/stae636)
-
-### Co-authored research
-
-- **First Polarimetric View of GX 349+2 with IXPE** — *The Astrophysical Journal* 985, 229 (2025). [DOI](https://doi.org/10.3847/1538-4357/add330)
-
-## What I bring to an engineering team
-
-- Python and Linux automation for satellite imagery and space mission archives
-- Held-out model evaluation, error analysis, and documented precision–recall tradeoffs
-- GeoTIFFs, vector exports, and quality reports that analysts can inspect in a GIS
-- Checkpointed processing and reproducible analyses for complex datasets
-
-## Professional direction
-
-Open to geospatial machine learning, Earth observation, scientific software engineering, and space-data engineering roles.
-
-<div align="center">
-
-### `observe → question → build → validate → discover`
-
-[![Explore repositories](https://img.shields.io/badge/Explore-varunastronomy-37C7FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/varunastronomy?tab=repositories)
-
-<sub>Only professional identity, institutional affiliation, publications, and public GitHub work are presented. No personal contact information is published.</sub>
-</div>
+<sub>Banner artwork generated for this portfolio. Project GIFs replay recorded examples. Imagery credits are linked on each project.</sub>
