@@ -14,13 +14,61 @@
 
 ## Satellite vision and language
 
-Four reproducible CPU pilots for satellite VQA, marked-object grounding, change captioning, and text-guided image search. [Code and measured results](https://github.com/varunastronomy/satellite-vision-language-lab)
+### Satellite Spatial VQA
+
+10/24 correct for the base model, tuned model, and shuffled-image control. [Code and results](https://github.com/varunastronomy/satellite-spatial-vqa)
 
 <p align="center">
-  <a href="https://github.com/varunastronomy/satellite-vision-language-lab"><img src="assets/projects/satellite-vision-language/pilots.webp" width="1440" alt="Four satellite vision-language pilots with real SpaceNet 7 imagery and building annotations."></a>
+  <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-cover.webp" width="960" alt="Satellite Spatial VQA cover using real satellite imagery"></a>
 </p>
 
-<sub>Imagery courtesy of the SpaceNet Partners and Planet · <a href="https://github.com/varunastronomy/satellite-vision-language-lab/blob/main/DATA_SOURCES.md">Data and license credits</a></sub>
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-demo.gif" width="960" alt="Animated replay of Satellite Spatial VQA results"></a>
+</p>
+
+<sub><a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
+
+### Satellite Building Grounding
+
+4/6 correct across three SpaceNet 7 sites with two supplied boxes per image. [Code and results](https://github.com/varunastronomy/satellite-building-grounding)
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-cover.webp" width="960" alt="Satellite Building Grounding cover using real satellite imagery"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-demo.gif" width="960" alt="Animated replay of Satellite Building Grounding results"></a>
+</p>
+
+<sub><a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
+
+### Satellite Change Captioning
+
+3/6 correct across three SpaceNet 7 pairs and their reversed versions. [Code and results](https://github.com/varunastronomy/satellite-change-captioning)
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-cover.webp" width="960" alt="Satellite Change Captioning cover using real satellite imagery"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-demo.gif" width="960" alt="Animated replay of Satellite Change Captioning results"></a>
+</p>
+
+<sub><a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
+
+### Satellite Image Retrieval
+
+Relevant tile ranked first for 2/4 queries. Mean nDCG@5 was 0.682 across galleries of 3 to 7 tiles. [Code and results](https://github.com/varunastronomy/satellite-image-retrieval)
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-cover.webp" width="960" alt="Satellite Image Retrieval cover using real satellite imagery"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-demo.gif" width="960" alt="Animated replay of Satellite Image Retrieval results"></a>
+</p>
+
+<sub><a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/DATA_SOURCES.md">Imagery and model credits</a></sub>
 
 ## Satellite analytics
 
