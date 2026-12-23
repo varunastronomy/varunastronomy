@@ -9,8 +9,18 @@
   [![Research](https://img.shields.io/badge/Peer--Reviewed_Research-4_Papers-E3BD79?style=for-the-badge)](#-peer-reviewed-science)
   [![GitHub](https://img.shields.io/badge/GitHub-varunastronomy-1D1913?style=for-the-badge&logo=github)](https://github.com/varunastronomy)
 
-  [Satellite analytics](#satellite-analytics) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
+  [Satellite vision and language](#satellite-vision-and-language) · [Satellite analytics](#satellite-analytics) · [Geospatial intelligence](#geospatial-intelligence) · [CPU inference capstone](#cpu-inference-capstone) · [Orbit classification](#orbit-classification) · [Orbit estimation](#orbit-estimation) · [Spacecraft telemetry](#spacecraft-telemetry) · [Earth observation](#earth-observation)
 </div>
+
+## Satellite vision and language
+
+Four reproducible CPU pilots for satellite VQA, marked-object grounding, change captioning, and text-guided image search. [Code and measured results](https://github.com/varunastronomy/satellite-vision-language-lab)
+
+<p align="center">
+  <a href="https://github.com/varunastronomy/satellite-vision-language-lab"><img src="assets/projects/satellite-vision-language/pilots.webp" width="1440" alt="Four satellite vision-language pilots with real SpaceNet 7 imagery and building annotations."></a>
+</p>
+
+<sub>Imagery courtesy of the SpaceNet Partners and Planet · <a href="https://github.com/varunastronomy/satellite-vision-language-lab/blob/main/DATA_SOURCES.md">Data and license credits</a></sub>
 
 ## Satellite analytics
 
