@@ -4,65 +4,252 @@
   <p>I build machine-learning and scientific Python pipelines for satellite imagery and space mission data.</p>
   <p>PhD Research Scholar · CHRIST (Deemed to be University), Bengaluru</p>
   <p>
+    <a href="#project-library">All 34 repositories</a> ·
     <a href="#satellite-vision-and-language">Satellite AI</a> ·
-    <a href="#satellite-analytics">Data engineering</a> ·
-    <a href="#peer-reviewed-science">Publications</a> ·
-    <a href="#project-library">Project library</a> ·
-    <a href="https://github.com/varunastronomy?tab=repositories">All repositories</a>
+    <a href="#earth-observation-and-geospatial-ml">Earth observation</a> ·
+    <a href="#orbit-analysis-and-spacecraft-systems">Space systems</a> ·
+    <a href="#x-ray-timing">X-ray timing</a> ·
+    <a href="#peer-reviewed-science">Publications</a>
   </p>
 </div>
 
-## Satellite vision and language
+## Project library
+
+### Satellite vision and language
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/projects/satellite-vision-language/vqa-motion.gif" width="390" alt="Satellite tiles replay with base, LoRA, and shuffled-image answers compared against a reference"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-spatial-vqa"><img src="assets/repository-gallery/satellite-spatial-vqa.gif" width="390" alt="Animated preview of Satellite Spatial VQA"></a><br>
       <strong><a href="https://github.com/varunastronomy/satellite-spatial-vqa">Satellite Spatial VQA</a></strong><br>
-      LoRA tuning and a shuffled-image control on held-out Sentinel-2 tiles.<br>
-      <sub><a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+      Compare base and LoRA answers with a shuffled-image control.<br><sub><a href="https://github.com/varunastronomy/satellite-spatial-vqa/blob/main/DATA_SOURCES.md">Data credits</a></sub>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/projects/satellite-vision-language/grounding-motion.gif" width="390" alt="A gold ring tracks the selected building, showing both a correct selection and an error"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-building-grounding"><img src="assets/repository-gallery/satellite-building-grounding.gif" width="390" alt="Animated preview of Satellite Building Grounding"></a><br>
       <strong><a href="https://github.com/varunastronomy/satellite-building-grounding">Satellite Building Grounding</a></strong><br>
-      Text-guided selection of annotated building boxes. 4 of 6 prompts correct.<br>
-      <sub><a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+      Resolve spatial prompts against annotated building candidates.<br><sub><a href="https://github.com/varunastronomy/satellite-building-grounding/blob/main/DATA_SOURCES.md">Data credits</a></sub>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/projects/satellite-vision-language/captions-motion.gif" width="390" alt="A moving swipe compares the same two satellite views in forward and reversed order"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-change-captioning"><img src="assets/repository-gallery/satellite-change-captioning.gif" width="390" alt="Animated preview of Satellite Change Captioning"></a><br>
       <strong><a href="https://github.com/varunastronomy/satellite-change-captioning">Satellite Change Captioning</a></strong><br>
-      A swipe through real before-and-after imagery and the reversed-pair test.<br>
-      <sub><a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+      Evaluate directional captions on dated image pairs and reversed controls.<br><sub><a href="https://github.com/varunastronomy/satellite-change-captioning/blob/main/DATA_SOURCES.md">Data credits</a></sub>
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/projects/satellite-vision-language/retrieval-motion.gif" width="390" alt="Two ranked satellite tiles per query with the relevance labels and ranking score"></a><br>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-image-retrieval"><img src="assets/repository-gallery/satellite-image-retrieval.gif" width="390" alt="Animated preview of Satellite Image Retrieval"></a><br>
       <strong><a href="https://github.com/varunastronomy/satellite-image-retrieval">Satellite Image Retrieval</a></strong><br>
-      Reranked held-out tiles with a relevant image first for 2 of 4 queries.<br>
-      <sub><a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/assets/cover.webp">Cover image</a> · <a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+      Rerank labeled Sentinel-2 tiles with natural-language queries.<br><sub><a href="https://github.com/varunastronomy/satellite-image-retrieval/blob/main/DATA_SOURCES.md">Data credits</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-vision-language-lab"><img src="assets/repository-gallery/satellite-vision-language-lab.gif" width="390" alt="Animated preview of Satellite Vision-Language Lab"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-vision-language-lab">Satellite Vision-Language Lab</a></strong><br>
+      Four CPU pilots covering questions, grounding, change captions, and search.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/satellite-analytics-portfolio"><img src="assets/repository-gallery/satellite-analytics-portfolio.gif" width="390" alt="Animated preview of Satellite Analytics Portfolio"></a><br>
+      <strong><a href="https://github.com/varunastronomy/satellite-analytics-portfolio">Satellite Analytics Portfolio</a></strong><br>
+      Evaluate city-held-out mapping and recoverable satellite batch inference.
     </td>
   </tr>
 </table>
 
-## Satellite analytics
+### Earth observation and geospatial ML
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping"><img src="assets/projects/satellite-analytics/sensor-fallback-replay.gif" width="390" alt="Fused optical and radar urban form predictions with radar-only fallback"></a><br>
-      <strong><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/02-urban-form-mapping">Urban Form Mapping</a></strong><br>
-      62.8% fused accuracy across 5,605 patches in six held-out cities.
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/agt-geospatial-intelligence"><img src="assets/repository-gallery/agt-geospatial-intelligence.gif" width="390" alt="Animated preview of Geospatial Intelligence Workbench"></a><br>
+      <strong><a href="https://github.com/varunastronomy/agt-geospatial-intelligence">Geospatial Intelligence Workbench</a></strong><br>
+      Regional benchmarks for urban growth, ground motion, and heat exposure.
     </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner"><img src="assets/projects/satellite-analytics/resume-replay.gif" width="390" alt="Satellite inference replay showing checkpoint recovery and cache reuse"></a><br>
-      <strong><a href="https://github.com/varunastronomy/satellite-analytics-portfolio/tree/main/03-satellite-inference-runner">Reproducible Satellite Inference</a></strong><br>
-      Resumes interrupted runs with matching outputs and reprocesses changed inputs.
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/sentinel-urban-change"><img src="assets/repository-gallery/sentinel-urban-change.gif" width="390" alt="Animated preview of Sentinel-2 Urban Change"></a><br>
+      <strong><a href="https://github.com/varunastronomy/sentinel-urban-change">Sentinel-2 Urban Change</a></strong><br>
+      Compare dated acquisitions and export candidate changes for GIS review.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/sentinel-flood-mapping"><img src="assets/repository-gallery/sentinel-flood-mapping.gif" width="390" alt="Animated preview of Sentinel-1 Flood Mapping"></a><br>
+      <strong><a href="https://github.com/varunastronomy/sentinel-flood-mapping">Sentinel-1 Flood Mapping</a></strong><br>
+      Map flood extent at 10 m with terrain features and event holdouts.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/repository-gallery/early-season-crop-mapping.gif" width="390" alt="Animated preview of Early-Season Crop Mapping"></a><br>
+      <strong><a href="https://github.com/varunastronomy/early-season-crop-mapping">Early-Season Crop Mapping</a></strong><br>
+      Benchmark how early Sentinel-2 can distinguish crops across held-out regions.
     </td>
   </tr>
 </table>
 
-<sub>Urban form imagery from <a href="https://github.com/zhu-xlab/So2Sat-LCZ42">So2Sat LCZ42</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></sub>
+### Orbit analysis and spacecraft systems
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/orbit-family-classification"><img src="assets/repository-gallery/orbit-family-classification.gif" width="390" alt="Animated preview of Orbit Family Classification"></a><br>
+      <strong><a href="https://github.com/varunastronomy/orbit-family-classification">Orbit Family Classification</a></strong><br>
+      Benchmark orbital features, calibration, and abstention on synthetic tracks.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark"><img src="assets/repository-gallery/sparse-orbit-estimation-benchmark.gif" width="390" alt="Animated preview of Sparse-Observation Orbit Estimation"></a><br>
+      <strong><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark">Sparse-Observation Orbit Estimation</a></strong><br>
+      Benchmark simulated orbit recovery, observation gaps, and uncertainty.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection"><img src="assets/repository-gallery/spacecraft-telemetry-anomaly-detection.gif" width="390" alt="Animated preview of Spacecraft Telemetry Anomalies"></a><br>
+      <strong><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection">Spacecraft Telemetry Anomalies</a></strong><br>
+      Evaluate alert policies and restartable replay on historical mission data.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/space-data-cpu-inference"><img src="assets/repository-gallery/space-data-cpu-inference.gif" width="390" alt="Animated preview of CPU Inference for Space Data"></a><br>
+      <strong><a href="https://github.com/varunastronomy/space-data-cpu-inference">CPU Inference for Space Data</a></strong><br>
+      Replay space-data decisions and compare FP32 and INT8 ONNX inference.
+    </td>
+  </tr>
+</table>
+
+### Mission pipelines and spectroscopy
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/varun-custom-nicer-pipeline"><img src="assets/repository-gallery/varun-custom-nicer-pipeline.gif" width="390" alt="Animated preview of Custom NICER Pipeline"></a><br>
+      <strong><a href="https://github.com/varunastronomy/varun-custom-nicer-pipeline">Custom NICER Pipeline</a></strong><br>
+      Orchestrate observation reduction and Level-3 products with failure isolation.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/custom-hxmt-processing-orchestrator"><img src="assets/repository-gallery/custom-hxmt-processing-orchestrator.gif" width="390" alt="Animated preview of HXMT Processing Orchestrator"></a><br>
+      <strong><a href="https://github.com/varunastronomy/custom-hxmt-processing-orchestrator">HXMT Processing Orchestrator</a></strong><br>
+      Coordinate research-stage Insight-HXMT event processing and products.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/nustar-public-archive-downloader"><img src="assets/repository-gallery/nustar-public-archive-downloader.gif" width="390" alt="Animated preview of NuSTAR Archive Downloader"></a><br>
+      <strong><a href="https://github.com/varunastronomy/nustar-public-archive-downloader">NuSTAR Archive Downloader</a></strong><br>
+      Query the public observation catalogue and retrieve datasets concurrently.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/spectral-product-generation"><img src="assets/repository-gallery/spectral-product-generation.gif" width="390" alt="Animated preview of Spectral Product Generation"></a><br>
+      <strong><a href="https://github.com/varunastronomy/spectral-product-generation">Spectral Product Generation</a></strong><br>
+      Generate spectra, backgrounds, responses, and grouped products.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/photonforge-xray-light-curves"><img src="assets/repository-gallery/photonforge-xray-light-curves.gif" width="390" alt="Animated preview of PhotonForge"></a><br>
+      <strong><a href="https://github.com/varunastronomy/photonforge-xray-light-curves">PhotonForge</a></strong><br>
+      Build GTI-aware source, background, and net X-ray light curves.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/xspecfit-spectral-fitting"><img src="assets/repository-gallery/xspecfit-spectral-fitting.gif" width="390" alt="Animated preview of XSpecFit"></a><br>
+      <strong><a href="https://github.com/varunastronomy/xspecfit-spectral-fitting">XSpecFit</a></strong><br>
+      Run PyXspec fits, report confidence intervals, and review results.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/fluxtrace-xray-flux-analysis"><img src="assets/repository-gallery/fluxtrace-xray-flux-analysis.gif" width="390" alt="Animated preview of FluxTrace"></a><br>
+      <strong><a href="https://github.com/varunastronomy/fluxtrace-xray-flux-analysis">FluxTrace</a></strong><br>
+      Measure model-dependent X-ray fluxes and uncertainties across observations.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/pyxspec-mcmc-explorer"><img src="assets/repository-gallery/pyxspec-mcmc-explorer.gif" width="390" alt="Animated preview of PyXspec MCMC Explorer"></a><br>
+      <strong><a href="https://github.com/varunastronomy/pyxspec-mcmc-explorer">PyXspec MCMC Explorer</a></strong><br>
+      Inspect spectral chains, posterior distributions, and parameter diagnostics.
+    </td>
+  </tr>
+</table>
+
+### X-ray timing
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/burstscope-xray-characterisation"><img src="assets/repository-gallery/burstscope-xray-characterisation.gif" width="390" alt="Animated preview of BurstScope"></a><br>
+      <strong><a href="https://github.com/varunastronomy/burstscope-xray-characterisation">BurstScope</a></strong><br>
+      Review burst morphology and export timing landmarks and event intervals.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/burst-oscillation-search"><img src="assets/repository-gallery/burst-oscillation-search.gif" width="390" alt="Animated preview of Burst Oscillation Search"></a><br>
+      <strong><a href="https://github.com/varunastronomy/burst-oscillation-search">Burst Oscillation Search</a></strong><br>
+      Search event data for trial-corrected periodic signals during X-ray bursts.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/khz-qpo-search"><img src="assets/repository-gallery/khz-qpo-search.gif" width="390" alt="Animated preview of kHz QPO Search"></a><br>
+      <strong><a href="https://github.com/varunastronomy/khz-qpo-search">kHz QPO Search</a></strong><br>
+      Search multiple X-ray observations for kilohertz oscillation candidates.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/mhz-qpo-search"><img src="assets/repository-gallery/mhz-qpo-search.gif" width="390" alt="Animated preview of mHz QPO Search"></a><br>
+      <strong><a href="https://github.com/varunastronomy/mhz-qpo-search">mHz QPO Search</a></strong><br>
+      Explore energy-resolved millihertz signals with Lomb–Scargle periodograms.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/rms-spectrum-analyzer"><img src="assets/repository-gallery/rms-spectrum-analyzer.gif" width="390" alt="Animated preview of RMS Spectrum Analyzer"></a><br>
+      <strong><a href="https://github.com/varunastronomy/rms-spectrum-analyzer">RMS Spectrum Analyzer</a></strong><br>
+      Measure power spectra and energy-resolved fractional RMS.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/xray-dip-classifier"><img src="assets/repository-gallery/xray-dip-classifier.gif" width="390" alt="Animated preview of X-ray Dip Classifier"></a><br>
+      <strong><a href="https://github.com/varunastronomy/xray-dip-classifier">X-ray Dip Classifier</a></strong><br>
+      Inspect and annotate dipping intervals in X-ray light curves.
+    </td>
+  </tr>
+</table>
+
+### Analysis, visualization, and portfolio
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/hardness-intensity-generator"><img src="assets/repository-gallery/hardness-intensity-generator.gif" width="390" alt="Animated preview of Hardness Intensity Generator"></a><br>
+      <strong><a href="https://github.com/varunastronomy/hardness-intensity-generator">Hardness Intensity Generator</a></strong><br>
+      Build background-subtracted hardness-intensity diagrams from FITS data.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/hid-parameter-animator"><img src="assets/repository-gallery/hid-parameter-animator.gif" width="390" alt="Animated preview of HID Parameter Animator"></a><br>
+      <strong><a href="https://github.com/varunastronomy/hid-parameter-animator">HID Parameter Animator</a></strong><br>
+      Replay spectral and timing parameters across hardness-intensity states.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/xray-parameter-trend-explorer"><img src="assets/repository-gallery/xray-parameter-trend-explorer.gif" width="390" alt="Animated preview of X-ray Parameter Trend Explorer"></a><br>
+      <strong><a href="https://github.com/varunastronomy/xray-parameter-trend-explorer">X-ray Parameter Trend Explorer</a></strong><br>
+      Inspect pairwise trends in timing and spectral parameters.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/accretion-rate-calculator"><img src="assets/repository-gallery/accretion-rate-calculator.gif" width="390" alt="Animated preview of Accretion Rate Calculator"></a><br>
+      <strong><a href="https://github.com/varunastronomy/accretion-rate-calculator">Accretion Rate Calculator</a></strong><br>
+      Estimate accretion rates with propagated observational uncertainties.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/spectral-radius-calculator"><img src="assets/repository-gallery/spectral-radius-calculator.gif" width="390" alt="Animated preview of Spectral Radius Calculator"></a><br>
+      <strong><a href="https://github.com/varunastronomy/spectral-radius-calculator">Spectral Radius Calculator</a></strong><br>
+      Explore model-dependent disk and blackbody radii.
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/varunastronomy/varunastronomy"><img src="assets/repository-gallery/varunastronomy.gif" width="390" alt="Animated preview of Portfolio README"></a><br>
+      <strong><a href="https://github.com/varunastronomy/varunastronomy">Portfolio README</a></strong><br>
+      The profile, visual demos, and publication links in one repository.
+    </td>
+  </tr>
+</table>
+
+Gallery GIFs use recorded demos, simulations, or workflow illustrations as labeled. Imagery includes Sentinel-2 and SpaceNet 7 data. [Animation sources and credits](assets/repository-gallery/credits.md)
 
 ## About my work
 
@@ -82,161 +269,8 @@ Open to roles in Earth observation, geospatial machine learning, scientific soft
 
 - **First Polarimetric View of GX 349+2 with IXPE** — *The Astrophysical Journal* 985, 229 (2025). [DOI](https://doi.org/10.3847/1538-4357/add330)
 
-## Project library
-
 <details>
-<summary><strong>Geospatial intelligence, orbit analysis, and telemetry</strong></summary>
-
-## Geospatial intelligence
-
-### Urban Growth Intelligence
-
-Bengaluru built-up expansion benchmark with 112,560 held-out raster cells. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence)
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence"><img src="assets/projects/geospatial-intelligence/urban-results.png" width="390" alt="Built-up growth reference map and held-out model scores"></a><br><strong>Holdout maps</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/01-urban-growth-intelligence"><img src="assets/projects/geospatial-intelligence/urban-growth.gif" width="390" alt="Five GHSL built-surface epochs from 2000 to 2020"></a><br><strong>Built-up growth replay</strong></td>
-  </tr>
-</table>
-
-### Sentinel-1 Ground Motion
-
-Coherence-screened line-of-sight displacement from public Sentinel-1 interferograms over Campi Flegrei. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation)
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation"><img src="assets/projects/geospatial-intelligence/sentinel1-results.png" width="390" alt="Relative displacement rate and Sentinel-1 coherence"></a><br><strong>Displacement and coherence maps</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/02-sentinel1-deformation"><img src="assets/projects/geospatial-intelligence/sentinel1-ground-motion.gif" width="390" alt="Eleven measured epochs of relative ground displacement"></a><br><strong>Relative displacement replay</strong></td>
-  </tr>
-</table>
-
-### Climate Heat Exposure
-
-Population-weighted heat exposure across 26 warm seasons in the Bengaluru region. [Project and results](https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure)
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure"><img src="assets/projects/geospatial-intelligence/climate-results.png" width="390" alt="Bengaluru area heat-exposure map and district-level uncertainty"></a><br><strong>Exposure and uncertainty maps</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/agt-geospatial-intelligence/tree/main/Projects/03-climate-heat-exposure"><img src="assets/projects/geospatial-intelligence/climate-heat-exposure.gif" width="390" alt="Annual heat exposure from 2000 to 2025"></a><br><strong>Warm-season heat replay</strong></td>
-  </tr>
-</table>
-
-## CPU inference capstone
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/space-data-cpu-inference"><img src="assets/projects/cpu-inference-capstone/cover.webp" width="760" alt="CPU inference pipeline cover showing two replay paths and their shared report format"></a>
-  <br><strong><a href="https://github.com/varunastronomy/space-data-cpu-inference">Reproducible CPU Inference for Space Data</a></strong>
-  <br><sub>Orbit estimation and abstention, archived NASA/JPL telemetry replay, and FP32 versus INT8 evidence · 82.8 ms p95 for a simulated orbit request.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/space-data-cpu-inference#orbit-classification-and-abstention"><img src="assets/projects/cpu-inference-capstone/orbit-policy.gif" width="100%" alt="Loop showing how the capstone accepts a supported synthetic orbit and withholds a larger unfamiliar orbit"></a><br><strong>Orbit decision replay</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/space-data-cpu-inference#cpu-latency-size-and-memory"><img src="assets/projects/cpu-inference-capstone/cpu-tradeoffs.gif" width="100%" alt="Loop comparing full precision and INT8 ONNX models by file size and p95 request latency"></a><br><strong>FP32 and INT8 CPU benchmark</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub><a href="https://github.com/varunastronomy/space-data-cpu-inference#results">Measured results</a> · <a href="https://github.com/varunastronomy/space-data-cpu-inference#run-both-examples">Run both examples</a></sub></p>
-
-## Orbit classification
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/orbit-family-classification"><img src="assets/projects/orbit-family-classification/cover.webp" width="760" alt="Synthetic orbit classification benchmark with a scatter plot of held-out orbital inclination and eccentricity"></a>
-  <br><strong><a href="https://github.com/varunastronomy/orbit-family-classification">Orbit Family Classification with Calibrated Abstention</a></strong>
-  <br><sub>706 synthetic trajectories · physics feature ablation · confidence testing on four unfamiliar orbit families.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/orbit-family-classification#animated-demos"><img src="assets/projects/orbit-family-classification/physics-ablation.gif" width="100%" alt="Loop comparing model performance with and without orbital features"></a><br><strong>Physics feature ablation</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/orbit-family-classification#animated-demos"><img src="assets/projects/orbit-family-classification/abstention-replay.gif" width="100%" alt="Loop comparing confidence-only decisions with orbital support checks and showing an unfamiliar family that the checks miss"></a><br><strong>When the model abstains</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub><a href="https://github.com/varunastronomy/orbit-family-classification#held-out-results">Held-out results and failure cases</a></sub></p>
-
-## Orbit estimation
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark"><img src="assets/projects/sparse-orbit-estimation/cover.webp" width="760" alt="Sparse-observation orbit estimation benchmark cover showing a simulated orbit and marked observation gaps"></a>
-  <br><strong><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark">Sparse-Observation Orbit Estimation</a></strong>
-  <br><sub>36 held-out synthetic trajectories · 71.4 m position RMSE and 95.0% uncertainty coverage in the gap scenario.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#animated-demos"><img src="assets/projects/sparse-orbit-estimation/gap-replay.gif" width="100%" alt="Loop comparing constant-velocity and physics-based prediction errors through a simulated measurement gap"></a><br><strong>Observation gap replay</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#animated-demos"><img src="assets/projects/sparse-orbit-estimation/gate-tradeoff.gif" width="100%" alt="Loop comparing a Kalman filter's response to biased sensor readings and unexpected orbital motion"></a><br><strong>Sensor bias and unexpected motion</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub><a href="https://github.com/varunastronomy/sparse-orbit-estimation-benchmark#results">Benchmark results and limitations</a></sub></p>
-
-## Spacecraft telemetry
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection.webp" width="760" alt="Concept illustration for Spacecraft Telemetry Anomaly Detection, showing a research satellite above Earth"></a>
-  <br><strong><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection">Spacecraft Telemetry Anomaly Detection</a></strong>
-  <br><sub>Historical ESA and NASA/JPL anomaly benchmarks with a restartable shadow replay.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection/nasa-telemetry-replay.gif" width="100%" alt="Loop of archived SMAP telemetry with a labeled anomaly and alerts inside and outside the reference interval"></a><br><strong>NASA/JPL telemetry replay</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#animated-examples"><img src="assets/projects/spacecraft-telemetry-anomaly-detection/shadow-policy-results.gif" width="100%" alt="Loop comparing measured false alerts, missed events, and shadow replay recovery checks"></a><br><strong>Alert tradeoff and rollback checks</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Concept cover by ImageGen · GIFs use historical telemetry and recorded results · <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection/blob/main/assets/shadow-policy-summary.webp">Alert comparison</a> · <a href="https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection#results">Benchmark results</a></sub></p>
-
-## Earth observation
-
-<p align="center">
-  <a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change.webp" width="760" alt="Urban change detection using two real Sentinel-2 acquisitions over Chongqing and a candidate change overlay"></a>
-  <br><strong><a href="https://github.com/varunastronomy/sentinel-urban-change">Urban Change Detection with Sentinel-2</a></strong>
-  <br><sub>Compare two satellite images and export candidate urban changes as a GeoTIFF and GIS polygons.</sub>
-</p>
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-  <a href="https://github.com/varunastronomy/sentinel-flood-mapping"><img src="assets/projects/sentinel-flood-mapping.webp" width="100%" alt="Open Flood Mapping at 10 m, a Sentinel-1 and terrain benchmark"></a>
-  <br><strong><a href="https://github.com/varunastronomy/sentinel-flood-mapping">Flood Mapping at 10 m with Sentinel-1 and Terrain Data</a></strong>
-  <br><sub>Native-resolution benchmark on 103 satellite tiles from 38 events, with eight activations held out for testing.</sub>
-  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events">Measured results</a></sub>
-    </td>
-    <td width="50%" align="center">
-  <a href="https://github.com/varunastronomy/early-season-crop-mapping"><img src="assets/projects/early-season-crop-mapping.webp" width="100%" alt="Open Early-season Crop Mapping, a Sentinel-2 project on classifying farm parcels"></a>
-  <br><strong><a href="https://github.com/varunastronomy/early-season-crop-mapping">Early-season crop mapping</a></strong>
-  <br><sub>Sentinel-2 crop classification benchmarked on 120,000 parcel-years, with a batch pipeline for new fields.</sub>
-  <br><sub>AI-generated project illustration · <a href="https://github.com/varunastronomy/early-season-crop-mapping#satellite-views-of-the-2018-holdout">Real satellite maps and results</a></sub>
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/chongqing-change-review.gif" width="100%" alt="Loop of real Chongqing imagery, model predictions, and benchmark errors"></a><br><strong>Chongqing before, after and reference check</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-urban-change#satellite-images-and-gifs"><img src="assets/projects/sentinel-urban-change/brittany-geotiff-to-gis.gif" width="100%" alt="Loop of real Brittany imagery, the change raster and exported GIS polygons"></a><br><strong>Brittany GeoTIFF to GIS demo</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Modified Copernicus Sentinel data 2017–2018 · <a href="https://github.com/varunastronomy/sentinel-urban-change#benchmark-results">Benchmark results and sources</a></sub></p>
-
-<table>
-  <tr>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#satellite-and-holdout-animations"><img src="assets/projects/sentinel-flood-mapping/radar-to-flood-map.gif" width="100%" alt="Loop showing real Sentinel-1 radar before and after a flood, model predictions, and reference comparison"></a><br><strong>Real radar and flood predictions</strong></td>
-    <td width="50%" align="center"><a href="https://github.com/varunastronomy/sentinel-flood-mapping#results-on-eight-new-holdout-events"><img src="assets/projects/sentinel-flood-mapping/eight-event-benchmark.gif" width="100%" alt="Loop comparing measured flood IoU across eight unseen events"></a><br><strong>Held-out benchmark results</strong></td>
-  </tr>
-</table>
-
-<p align="center"><sub>Radar imagery contains modified Copernicus Sentinel data 2021–2022. Source and validation details are in the project.</sub></p>
-
-</details>
-
-<details>
-<summary><strong>Technical skills and research software</strong></summary>
+<summary><strong>Research software and technical methods</strong></summary>
 
 ## Technical flight deck
 
@@ -299,14 +333,14 @@ Population-weighted heat exposure across 26 warm seasons in the Bengaluru region
 </details>
 
 <details>
-<summary><strong>Astrophysics research and visualizations</strong></summary>
+<summary><strong>Astrophysics visualizations</strong></summary>
 
 ## About me
 
 My Earth observation portfolio covers early-season crop classification, flood extent mapping, and urban change detection with Sentinel imagery. I test models on held-out data, document where they succeed and fail, and export results as GeoTIFFs and GIS polygons. My PhD research in X-ray astronomy adds experience with mission data, statistical inference, and uncertainty analysis.
 
 <div align="center">
-  <img src="assets/varun-cosmic-command-center.png" width="100%" alt="Cosmic research command centre representing scientific software and mission-data analysis">
+  <a href="assets/varun-cosmic-command-center.png">Cosmic research command centre representing scientific software and mission-data analysis</a>
 </div>
 
 ```text
@@ -315,7 +349,7 @@ MISSION DATA → CALIBRATION → TIMING + SPECTRA → INFERENCE → PEER-REVIEWE
 ```
 
 <div align="center">
-  <img src="assets/research-workflow.gif" width="100%" alt="Synthetic workflow from space data through analysis and interpretation">
+  <a href="assets/research-workflow.gif">Synthetic workflow from space data through analysis and interpretation</a>
   <br><sub><b>Synthetic portfolio visualisation:</b> conceptual workflow, not observational data.</sub>
 </div>
 
@@ -325,15 +359,15 @@ These loops connect the portfolio's software themes to the astrophysical systems
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-burst.gif" width="100%" alt="Synthetic thermonuclear burst on an accreting neutron star"><br><b>Thermonuclear neutron-star burst</b><br><sub>Runaway surface burning motivates burst timing, morphology, spectroscopy, and oscillation searches.</sub></td>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/spinning-black-hole.gif" width="100%" alt="Synthetic rotating black hole and relativistic accretion flow"><br><b>Rotating black hole</b><br><sub>Relativistic accretion links high-energy observations to compact-object geometry and strong gravity.</sub></td>
+    <td width="50%" align="center"><a href="assets/dynamic-universe/neutron-star-burst.gif">Synthetic thermonuclear burst on an accreting neutron star</a><br><b>Thermonuclear neutron-star burst</b><br><sub>Runaway surface burning motivates burst timing, morphology, spectroscopy, and oscillation searches.</sub></td>
+    <td width="50%" align="center"><a href="assets/dynamic-universe/spinning-black-hole.gif">Synthetic rotating black hole and relativistic accretion flow</a><br><b>Rotating black hole</b><br><sub>Relativistic accretion links high-energy observations to compact-object geometry and strong gravity.</sub></td>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/neutron-star-jets.gif" width="100%" alt="Synthetic accreting neutron star with bipolar jets"><br><b>Neutron-star jets</b><br><sub>Accretion, magnetic fields, and outflows connect timing and spectral state evolution.</sub></td>
-    <td width="50%" align="center"><img src="assets/dynamic-universe/stellar-flare.gif" width="100%" alt="Synthetic magnetic flare above a stellar surface"><br><b>Magnetic stellar flare</b><br><sub>Transient detection and time-resolved analysis reveal rapid energy release in magnetised plasma.</sub></td>
+    <td width="50%" align="center"><a href="assets/dynamic-universe/neutron-star-jets.gif">Synthetic accreting neutron star with bipolar jets</a><br><b>Neutron-star jets</b><br><sub>Accretion, magnetic fields, and outflows connect timing and spectral state evolution.</sub></td>
+    <td width="50%" align="center"><a href="assets/dynamic-universe/stellar-flare.gif">Synthetic magnetic flare above a stellar surface</a><br><b>Magnetic stellar flare</b><br><sub>Transient detection and time-resolved analysis reveal rapid energy release in magnetised plasma.</sub></td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="assets/dynamic-universe/accreting-binary.gif" width="70%" alt="Synthetic binary system transferring matter into an accretion disk"><br><b>Accreting compact binary</b><br><sub>Roche-lobe overflow feeds the disc–compact-object system that underpins the portfolio's mission pipelines, HIDs, timing, and spectroscopy.</sub></td>
+    <td colspan="2" align="center"><a href="assets/dynamic-universe/accreting-binary.gif">Synthetic binary system transferring matter into an accretion disk</a><br><b>Accreting compact binary</b><br><sub>Roche-lobe overflow feeds the disc–compact-object system that underpins the portfolio's mission pipelines, HIDs, timing, and spectroscopy.</sub></td>
   </tr>
 </table>
 
@@ -344,24 +378,34 @@ These loops connect the portfolio's software themes to the astrophysical systems
 <details>
 <summary><strong>Live repository index</strong></summary>
 
-## Live repository index
-
-Automatically refreshed daily and available on demand.
-
 <!-- REPOSITORY_INDEX_START -->
 - [accretion-rate-calculator](https://github.com/varunastronomy/accretion-rate-calculator) — Independent X-ray astronomy research software by M. Varun.
+- [agt-geospatial-intelligence](https://github.com/varunastronomy/agt-geospatial-intelligence) — Three reproducible geospatial intelligence benchmarks for urban growth, Sentinel-1 ground motion, and regional heat exposure.
 - [burst-oscillation-search](https://github.com/varunastronomy/burst-oscillation-search) — Search X-ray burst event data for trial-corrected FFT and Z-squared oscillation candidates.
 - [burstscope-xray-characterisation](https://github.com/varunastronomy/burstscope-xray-characterisation) — Interactive Python workflow for measuring timing landmarks and generating GTIs from thermonuclear X-ray burst light curves.
 - [custom-hxmt-processing-orchestrator](https://github.com/varunastronomy/custom-hxmt-processing-orchestrator) — Independent X-ray astronomy research software by M. Varun.
+- [early-season-crop-mapping](https://github.com/varunastronomy/early-season-crop-mapping) — How early can Sentinel-2 identify a crop? A geographically held-out benchmark for early-season crop classification.
 - [fluxtrace-xray-flux-analysis](https://github.com/varunastronomy/fluxtrace-xray-flux-analysis) — Measure model-dependent X-ray fluxes and uncertainties across observation sets with PyXspec.
 - [hardness-intensity-generator](https://github.com/varunastronomy/hardness-intensity-generator) — Generate background-subtracted X-ray hardness-intensity diagrams and reusable FITS products.
 - [hid-parameter-animator](https://github.com/varunastronomy/hid-parameter-animator) — Independent X-ray astronomy research software by M. Varun.
 - [khz-qpo-search](https://github.com/varunastronomy/khz-qpo-search) — Independent X-ray astronomy research software by M. Varun.
 - [mhz-qpo-search](https://github.com/varunastronomy/mhz-qpo-search) — Independent X-ray astronomy research software by M. Varun.
 - [nustar-public-archive-downloader](https://github.com/varunastronomy/nustar-public-archive-downloader) — Independent X-ray astronomy research software by M. Varun.
+- [orbit-family-classification](https://github.com/varunastronomy/orbit-family-classification) — Synthetic orbit family classification with physics ablation, confidence calibration, and held-out unfamiliar-family tests.
 - [photonforge-xray-light-curves](https://github.com/varunastronomy/photonforge-xray-light-curves) — PhotonForge: concurrent, GTI-aware X-ray light-curve generation and background subtraction
 - [pyxspec-mcmc-explorer](https://github.com/varunastronomy/pyxspec-mcmc-explorer) — Independent X-ray astronomy research software by M. Varun.
 - [rms-spectrum-analyzer](https://github.com/varunastronomy/rms-spectrum-analyzer) — Measure GTI-aware, energy-resolved X-ray fractional RMS with Stingray.
+- [satellite-analytics-portfolio](https://github.com/varunastronomy/satellite-analytics-portfolio) — City-held-out Sentinel mapping and a recoverable geospatial inference runner
+- [satellite-building-grounding](https://github.com/varunastronomy/satellite-building-grounding) — Text-guided building-box selection on real SpaceNet 7 imagery.
+- [satellite-change-captioning](https://github.com/varunastronomy/satellite-change-captioning) — Directional captions and reversed-pair controls on real satellite imagery.
+- [satellite-image-retrieval](https://github.com/varunastronomy/satellite-image-retrieval) — Vision-language reranking of Sentinel-2 tiles for text queries.
+- [satellite-spatial-vqa](https://github.com/varunastronomy/satellite-spatial-vqa) — Rank-4 LoRA and image-shuffle evaluation on Sentinel-2 tiles.
+- [satellite-vision-language-lab](https://github.com/varunastronomy/satellite-vision-language-lab) — Four CPU pilots for satellite VQA, building grounding, change captions, and text-guided image search.
+- [sentinel-flood-mapping](https://github.com/varunastronomy/sentinel-flood-mapping) — Native 10 m Sentinel-1 flood mapping benchmark with terrain features, event holdouts, and georeferenced predictions.
+- [sentinel-urban-change](https://github.com/varunastronomy/sentinel-urban-change) — Sentinel-2 urban change detection with geographic holdout validation and GIS-ready change maps
+- [space-data-cpu-inference](https://github.com/varunastronomy/space-data-cpu-inference) — Reproducible CPU inference capstone for synthetic orbit classification and historical spacecraft telemetry replay with FP32/INT8 ONNX benchmarks.
+- [spacecraft-telemetry-anomaly-detection](https://github.com/varunastronomy/spacecraft-telemetry-anomaly-detection) — Spacecraft telemetry anomaly benchmarks on historical ESA and NASA data, with a restartable shadow replay and alert-policy evaluation.
+- [sparse-orbit-estimation-benchmark](https://github.com/varunastronomy/sparse-orbit-estimation-benchmark) — Reproducible simulated orbit estimation with Kalman filters, observation gaps, uncertainty calibration, and failure-case replay.
 - [spectral-product-generation](https://github.com/varunastronomy/spectral-product-generation) — Concurrent, GTI-aware generation and organization of X-ray spectra, responses, backgrounds, and analysis products.
 - [spectral-radius-calculator](https://github.com/varunastronomy/spectral-radius-calculator) — Independent X-ray astronomy research software by M. Varun.
 - [varun-custom-nicer-pipeline](https://github.com/varunastronomy/varun-custom-nicer-pipeline) — M. Varun's independent, fault-tolerant Python pipeline for NICER data reduction and Level-3 product orchestration.
@@ -371,5 +415,3 @@ Automatically refreshed daily and available on demand.
 <!-- REPOSITORY_INDEX_END -->
 
 </details>
-
-<sub>Banner artwork generated for this portfolio. Project GIFs replay recorded examples. Imagery credits are linked on each project.</sub>
