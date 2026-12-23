@@ -241,13 +241,13 @@ Population-weighted heat exposure across 26 warm seasons in the Bengaluru region
 ## Technical flight deck
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Scientific_Computing-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-Research_Automation-FCC624?style=flat-square&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/HEASoft-Mission_Analysis-143D59?style=flat-square">
-  <img src="https://img.shields.io/badge/XSPEC-Spectral_Inference-702963?style=flat-square">
-  <img src="https://img.shields.io/badge/Stingray-X--ray_Timing-00A6A6?style=flat-square">
-  <img src="https://img.shields.io/badge/Astropy-FITS_%26_Time-FF7A00?style=flat-square&logo=astropy&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub_Actions-Validation-2088FF?style=flat-square&logo=githubactions&logoColor=white">
+  <img src="https://img.shields.io/badge/Python-Scientific_Computing-177E78?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-Research_Automation-177E78?style=flat-square&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/HEASoft-Mission_Analysis-177E78?style=flat-square">
+  <img src="https://img.shields.io/badge/XSPEC-Spectral_Inference-177E78?style=flat-square">
+  <img src="https://img.shields.io/badge/Stingray-X--ray_Timing-177E78?style=flat-square">
+  <img src="https://img.shields.io/badge/Astropy-FITS_%26_Time-177E78?style=flat-square&logo=astropy&logoColor=white">
+  <img src="https://img.shields.io/badge/GitHub_Actions-Validation-177E78?style=flat-square&logo=githubactions&logoColor=white">
 </p>
 
 **Mission experience:** NICER · NuSTAR · AstroSat · RXTE · Insight-HXMT · XPoSat · IXPE<br>
